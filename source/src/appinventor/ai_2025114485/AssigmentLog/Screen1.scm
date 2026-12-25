@@ -1,0 +1,4 @@
+#|
+$JSON
+{"authURL":["ai2a.appinventor.mit.edu"],"YaVersion":"239","Source":"Form","Properties":{"$Name":"Screen1","$Type":"Form","$Version":"32","ActionBar":"True","AppName":"AssigmentLog","Title":"Screen1","Uuid":"0","$Components":[{"$Name":"HorizontalArrangement1","$Type":"HorizontalArrangement","$Version":"4","AlignHorizontal":"3","AlignVertical":"2","Height":"-2","Width":"-2","Image":"mainLogin.jpeg","Uuid":"-1215528144","$Components":[{"$Name":"Enter_btn","$Type":"Button","$Version":"8","BackgroundColor":"&HFFFF0000","FontBold":"True","FontSize":"16","FontTypeface":"Minecraft.ttf","Text":"ENTER","TextColor":"&HFFFFFF00","Uuid":"-12198848"}]}]}}
+|#
